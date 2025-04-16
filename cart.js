@@ -44,3 +44,5 @@ document.getElementById("checkout-btn").addEventListener("click", function () {
 });
 
 window.onload = loadCart;
+
+alert("Added Successfully!");
